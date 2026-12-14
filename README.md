@@ -16,6 +16,7 @@ A focused, no-noise list of **Model Context Protocol (MCP)** servers for real bu
 - **[mcp-recon](https://github.com/nickpending/mcp-recon)** - Conversational recon for domains, IPs, and ASNs. Turns plain questions into targeted HTTP/ASN checks.
 - **[Shodan MCP](https://github.com/Cyreslab-AI/shodan-mcp-server)** - Map exposed hosts and services and pivot on CVEs from Shodan results.
 - **[Censys MCP](https://github.com/nickpending/mcp-censys)** - Enumerate hosts, certs, and services across the internet map with Censys Search.
+- **[QuorumProof MCP (remote)](https://quorumproof.com/docs/)** - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, no auth) for deterministic passive domain DNS, DMARC, SPF, CAA, and DNSSEC posture audits.
 
 ## 🕷️ Crawling, Fetching & Evidence
 
