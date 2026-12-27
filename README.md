@@ -39,6 +39,7 @@ A focused, no-noise list of **Model Context Protocol (MCP)** servers for real bu
 
 ## 🛠️ Orchestration
 
+- **[BB-Huge Pro](https://github.com/ShulkwiSEC/bb-huge-pro)** - Self-hosted bug bounty workbench with 121 MCP tools, policy-gated 24-stage checkpointed recon, typed Knowledge Graph v9 exploit-chain inference, FalkorDB GraphRAG, 423 security skills, and Practice Lab (lighter starter edition: [bb-huge](https://github.com/ShulkwiSEC/bb-huge)).
 - **[secops-mcp](https://github.com/securityfortech/secops-mcp)** - Multi-tool hub wiring common security utilities behind a simple MCP interface for bug bounty workflows.
 
 ## 📬 Contact
